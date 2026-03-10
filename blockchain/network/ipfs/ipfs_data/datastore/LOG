@@ -1,0 +1,68 @@
+=============== Nov 11, 2025 (UTC) ===============
+16:21:55.949929 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+16:21:55.972214 db@open opening
+16:21:55.978394 version@stat F·[] S·0B[] Sc·[]
+16:21:55.988458 db@janitor F·2 G·0
+16:21:55.988586 db@open done T·11.588411ms
+16:21:56.071380 db@close closing
+16:21:56.071830 db@close done T·269.016µs
+=============== Nov 11, 2025 (UTC) ===============
+16:21:56.143082 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+16:21:56.143411 version@stat F·[] S·0B[] Sc·[]
+16:21:56.143467 db@open opening
+16:21:56.143607 journal@recovery F·1
+16:21:56.149804 journal@recovery recovering @1
+16:21:56.152424 memdb@flush created L0@2 N·6 S·1KiB "/F5..4MA,v6":"/pi..rty,v1"
+16:21:56.152792 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+16:21:56.159486 db@janitor F·3 G·0
+16:21:56.159607 db@open done T·16.115569ms
+16:21:56.163113 db@close closing
+16:21:56.163566 db@close done T·391.042µs
+=============== Nov 11, 2025 (UTC) ===============
+16:21:56.219686 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+16:21:56.220065 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+16:21:56.220101 db@open opening
+16:21:56.220173 journal@recovery F·1
+16:21:56.220358 journal@recovery recovering @3
+16:21:56.220941 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+16:21:56.232094 db@janitor F·3 G·0
+16:21:56.232164 db@open done T·12.045075ms
+16:21:56.235776 db@close closing
+16:21:56.236098 db@close done T·305.902µs
+=============== Nov 11, 2025 (UTC) ===============
+16:21:56.330955 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+16:21:56.331500 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+16:21:56.331593 db@open opening
+16:21:56.331739 journal@recovery F·1
+16:21:56.337134 journal@recovery recovering @5
+16:21:56.341029 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+16:21:56.358382 db@janitor F·3 G·0
+16:21:56.358442 db@open done T·26.81707ms
+16:44:27.937592 memdb@flush N·28717 S·3MiB
+16:44:28.004492 memdb@flush created L0@10 N·28717 S·3MiB "/F5..YYQ,v16561":"/re..egy,v8"
+16:44:28.004705 version@stat F·[2] S·3MiB[3MiB] Sc·[0.50]
+16:44:28.015053 memdb@flush committed F·1 T·77.236914ms
+16:44:28.016230 journal@remove removed @7
+16:44:48.105084 memdb@flush N·28677 S·3MiB
+16:44:48.149278 memdb@flush created L0@12 N·28677 S·3MiB "/pr..SNU,v30039":"/pr..SNU,v43613"
+16:44:48.149421 version@stat F·[3] S·7MiB[7MiB] Sc·[0.75]
+16:44:48.151270 memdb@flush committed F·1 T·46.116032ms
+16:44:48.152516 journal@remove removed @9
+17:34:57.240513 memdb@flush N·28676 S·3MiB
+17:34:57.327178 memdb@flush created L0@14 N·28676 S·3MiB "/F5..4DY,v58740":"/pr..Q6U,v81441"
+17:34:57.327341 version@stat F·[4] S·10MiB[10MiB] Sc·[1.00]
+17:34:57.384533 memdb@flush committed F·1 T·143.883583ms
+17:34:57.385369 journal@remove removed @11
+17:34:57.385978 table@compaction L0·4 -> L1·0 S·10MiB Q·86848
+17:34:57.436210 table@build created L1@15 N·16075 S·2MiB "/F5..4DY,v58740":"/pr..IPY,v7030"
+17:34:57.490009 table@build created L1@16 N·16173 S·2MiB "/pr..SNU,v31306":"/pr..SNU,v53021"
+17:34:57.532388 table@build created L1@17 N·16201 S·2MiB "/pr..SNU,v37123":"/pr..AM6,v74302"
+17:34:57.578602 table@build created L1@18 N·16201 S·2MiB "/pr..556,v75478":"/pr..XVG,v15086"
+17:34:57.627770 table@build created L1@19 N·16158 S·2MiB "/pr..IPY,v12063":"/pr..IPY,v1816"
+17:34:57.642500 table@build created L1@20 N·4316 S·554KiB "/pr..SNU,v31860":"/re..egy,v8"
+17:34:57.643286 version@stat F·[0 6] S·10MiB[0B 10MiB] Sc·[0.00 0.11]
+17:34:57.646241 table@compaction committed F+2 S-176KiB Ke·0 D·952 T·260.194767ms
+17:34:57.647207 table@remove removed @14
+17:34:57.648206 table@remove removed @12
+17:34:57.649074 table@remove removed @10
+17:34:57.649188 table@remove removed @2

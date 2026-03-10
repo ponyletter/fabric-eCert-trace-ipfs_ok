@@ -1,0 +1,19 @@
+app:
+  name: "fabricTraceServer"
+  mode: "dev"
+  port: 9090
+  salt: "testsalt"
+jwt:
+  secret: "testsecret"
+  issuer: "fabricTraceServer"
+mysql:
+  host: "127.0.0.1"
+  port: 3306
+  user: "sugar20251108"  
+  password : "sugar20251108"
+  charset: "utf8mb4"
+  db : "sugar20251108"
+ipfs:
+  host: "107.173.85.97"
+  port: 6001
+  
